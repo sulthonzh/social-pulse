@@ -74,7 +74,7 @@ dev = [
     "pip-audit>=2.7.0",
 
     # Load Testing
-    "locust>=2.31.0",
+    "locust>=2.48.0",
 ]
 
 [project.scripts]
