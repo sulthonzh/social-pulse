@@ -42,7 +42,7 @@ dbt = [
 ]
 ml = [
     "transformers>=4.45.0",
-    "torch>=2.4.0",
+    "torch>=2.15.0",
     "lingua-language-detector>=2.0.0",
     "keybert>=0.8.0",
     "sentence-transformers>=3.0.0",
