@@ -10,7 +10,7 @@ keywords = ["social-media", "sentiment-analysis", "data-pipeline", "analytics", 
 dependencies = [
     # Database & Storage
     "duckdb>=1.1.0",
-    "polars>=1.0.0",
+    "polars>=2.2.0",
 
     # LLM API
     "openai>=1.0.0",
